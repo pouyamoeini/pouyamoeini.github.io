@@ -9,14 +9,14 @@ last_name: Moeini
 contact_note: >
   E-mail is the best way to reach me. Feel free to send me a message!
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Pouya (Seyed AmirPouya) Moeini, PhD student at the University of Cambridge working on information theory:
-  error exponents, mismatched and universal decoding, and joint source-channel coding.
+  Pouya (Seyed AmirPouya) Moeini, PhD student at the University of Cambridge working on information theory
+  and probability, with interests in statistical inference, learning theory, and combinatorics.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Pouya Moeini, AmirPouya Moeini, Seyed AmirPouya Moeini, information theory, error exponents, mismatched decoding, universal decoding, joint source-channel coding, University of Cambridge # add your own keywords or leave empty
+keywords: Pouya Moeini, AmirPouya Moeini, Seyed AmirPouya Moeini, information theory, probability, statistical inference, learning theory, combinatorics, error exponents, mismatched decoding, universal decoding, University of Cambridge # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
-icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
+icon: favicon.png # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://pouyamoeini.github.io
 baseurl:
