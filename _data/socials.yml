@@ -10,15 +10,18 @@
 # blogger_url: # your blogger URL
 # bluesky_url: # your bluesky URL
 cv_pdf: /assets/pdf/my_cv.pdf # path to your CV PDF file
+scholar_userid: BN57dkoAAAAJ # your Google Scholar ID
+linkedin_username: pouya-moeini-472b29177
+email: sam297@cam.ac.uk # your email address
+ieee_id: 352663946647726
+x_username: MoiniPouya76395
 # dblp_url: # your DBLP profile url
 # discord_id: # your discord id (18-digit unique numerical identifier)
-email: sam297@cam.ac.uk # your email address
 # facebook_id: # your facebook id
 # flickr_id: # your flickr id
 # github_username: # your GitHub user name
 # gitlab_username: # your GitLab user name
 # hal_id: # your HAL id (https://hal.science/)
-ieee_id: 352663946647726
 # inspirehep_id: 1010907 # Inspire HEP author ID
 # instagram_id: # your instagram id
 # kaggle_id: # your kaggle id
@@ -26,7 +29,6 @@ ieee_id: 352663946647726
 # lastfm_id: # your lastfm id
 # lattes_id: # your ID on Lattes (Brazilian Lattes CV)
 # leetcode_id: # your LeetCode id
-linkedin_username: pouya-moeini-472b29177
 # mastodon_username: # your mastodon instance+username in the format instance.tld/@username
 # medium_username: # your Medium username
 # orcid_id: # your ORCID ID
@@ -36,7 +38,6 @@ linkedin_username: pouya-moeini-472b29177
 # quora_username: # your Quora username
 # research_gate_profile: # your profile on ResearchGate
 # rss_icon: false # comment this line to hide the RSS icon
-scholar_userid: BN57dkoAAAAJ # your Google Scholar ID
 # scopus_id: # your profile on Scopus
 # semanticscholar_id: # your Semantic Scholar ID
 # spotify_id: # your spotify id
@@ -49,7 +50,6 @@ scholar_userid: BN57dkoAAAAJ # your Google Scholar ID
 # wikidata_id: # your wikidata id
 # wikipedia_id: # your wikipedia id (Case sensitive)
 # work_url: # work page URL
-x_username: MoiniPouya76395
 # youtube_id: # your youtube channel id (youtube.com/@<youtube_id>)
 # zotero_username: # your zotero username
 # custom_social: # can be any name here other than the ones already defined above
