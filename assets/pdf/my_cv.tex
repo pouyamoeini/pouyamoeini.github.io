@@ -1,0 +1,400 @@
+% ==========================================================================
+%  CV -- AmirPouya Moeini (Academic / postdoc version)
+%  Rebuilt from the 25 November 2026 PDF (December 2026).
+%  Single self-contained file: compile with pdfLaTeX.
+% ==========================================================================
+\documentclass[11pt]{article}
+
+% -------------------- PAGE LAYOUT --------------------
+\usepackage[a4paper,
+            left=0.5in, right=0.5in,
+            top=0.3in, bottom=0.4in,
+            headheight=0pt, headsep=0pt]{geometry}
+
+% -------------------- FONTS & ENCODING --------------------
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}   % proper accents, "|" glyph, bold small caps
+  \input{glyphtounicode}     % machine-readable / ATS-parsable PDF
+  \pdfgentounicode=1
+\fi
+
+% -------------------- PACKAGES --------------------
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{fontawesome5}
+\usepackage[hidelinks]{hyperref}   % keep hyperref last
+\hypersetup{
+  pdftitle  = {AmirPouya Moeini -- CV},
+  pdfauthor = {AmirPouya Moeini}
+}
+
+% -------------------- GENERAL STYLE --------------------
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% -------------------- COLOURS --------------------
+\definecolor{maincolor1}{RGB}   {0 , 50, 200}
+\definecolor{maincolor2}{RGB}   {0 , 50, 200}
+\definecolor{maincolorIcon}{RGB}{50, 100, 150}
+\definecolor{sectioncol}{RGB}   {50, 100, 200}
+\definecolor{linecolor}{RGB}    {50, 100, 200}
+\definecolor{hilightColor}{RGB} {50, 150, 150}
+
+% -------------------- SECTION FORMATTING --------------------
+\titleformat{\section}{\color{sectioncol}
+  \vspace{-5pt}\raggedright\large
+}{}{0em}{}[{\color{linecolor}\titlerule} \vspace{-3pt}]
+
+\titleformat{\subsection}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{\hspace{-.15in}}{0em}{}[\color{black}\vspace{-8pt}]
+
+% -------------------- CUSTOM COMMANDS --------------------
+\newcommand{\icon}[1]{{\color{maincolorIcon}\faIcon{#1}}}
+\newcommand{\txtit}[1]{{\color{hilightColor} \textit{#1}}}
+
+\newcommand{\resumeItem}[1]{
+  \item\footnotesize{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\doilink}[1]{\href{https://doi.org/#1}{\color{maincolorIcon}DOI}}
+
+% Honours table
+\newcommand{\HonorListStart}{
+\begin{tabular*}{\textwidth}{c@{\extracolsep{10pt}}l@{\extracolsep{\fill}}r}
+}
+\newcommand{\HonorListEnd}{
+\end{tabular*}\vspace{-7pt}
+}
+\newcommand{\resumeHonors}[4]{
+      \hspace{10pt} { \footnotesize#1} & \textbf{\small #2} \hspace{2pt} \textit{\small #3} & { \footnotesize#4} \\
+}
+
+% Education entry: {degree}{dates}{institution}{right-hand note}{details}
+\newcommand{\education}[5]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+       \textbf{\small #1} & \tiny{\icon{calendar-alt}} \footnotesize #2 \\
+      {\footnotesize \icon{university}} {\footnotesize#3} & \textit{\footnotesize #4} \\
+    \end{tabular*}
+    {\footnotesize #5\par}
+    \vspace{-3pt}
+}
+
+% Publication link (the negative kerns stop long titles from overflowing the row)
+\newcommand{\publink}[1]{\!\!\!\!\!\!\!\!\!\!\!\href{#1}{\tiny \icon{link} \footnotesize{[\underline{Link}]}}}
+
+% Skills
+\newcommand{\prlan}[1]{\footnotesize #1}
+
+% Courses
+\newcommand{\course}[1]{\footnotesize #1\\}
+\newcommand{\coursel}[2]{\footnotesize #1 (\textit{#2})}
+
+% \pub{label}{title}{authors}{venue and status}{link}
+\newenvironment{publist}
+  {\begin{itemize}[leftmargin=0.55in, labelwidth=0.32in, labelsep=0.08in, align=left,
+                   itemsep=3.5pt, parsep=0pt, topsep=1pt]}
+  {\end{itemize}}
+\newcommand{\pub}[5]{%
+  \item[{\footnotesize\color{sectioncol}[#1]}]
+  {\small #2}\hfill{\footnotesize #5}\par
+  {\footnotesize #3, #4.\par}}
+\newcommand{\pubgroup}[1]{\item[]\hspace*{-0.4in}{\small\textit{#1}}}
+\newcommand{\arxivlink}[1]{\href{#1}{\color{maincolorIcon}arXiv}}
+\newcommand{\ieeelink}[1]{\href{#1}{\color{maincolorIcon}IEEE Xplore}}
+\newcommand{\pdflink}[1]{\href{#1}{\color{maincolorIcon}PDF}}
+
+% -------------------- ADDITIONAL MACROS (December 2026) --------------------
+\newcommand{\doilinkurl}[1]{\href{https://doi.org/#1}{\color{maincolorIcon}DOI}}
+% Labelled paragraph: {label}{text}
+\newcommand{\cvpara}[2]{\item {\footnotesize\textbf{#1}: #2\par}}
+% Academic visit: {institution}{place}{dates}{details}
+\newcommand{\visit}[4]{%
+  \item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    {\footnotesize\icon{university}} {\small\textbf{#1}, #2} & {\footnotesize #3} \\
+  \end{tabular*}\par\vspace{-1pt}
+  {\footnotesize #4\par}\vspace{-1pt}}
+% Role heading: {left}{right}
+\newcommand{\role}[2]{%
+  \item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    {\small #1} & {\footnotesize #2} \\
+  \end{tabular*}\par\vspace{-1pt}}
+\newenvironment{tightbullets}
+  {\begin{itemize}[leftmargin=0.25in, itemsep=0pt, parsep=0pt, topsep=1pt]\footnotesize}
+  {\end{itemize}}
+% Reference block: {name}{institution}{email}
+\newcommand{\referee}[3]{%
+  \begin{minipage}[t]{0.31\textwidth}
+    {\small\textbf{#1}}\\[1pt]
+    {\footnotesize #2}\\[1pt]
+    {\footnotesize {\tiny\icon{envelope}} \href{mailto:#3}{#3}}
+  \end{minipage}}
+
+% ==========================================================================
+\begin{document}
+
+\vspace*{-27pt}
+
+% -------------------- HEADER --------------------
+\begin{center}
+    {\Huge AmirPouya \textbf{\color{maincolor1}\scshape Moeini}} \\ \vspace{5pt}
+    {\color{maincolor2} PhD Student, University of Cambridge, Trinity Hall \vspace{8pt} \\}
+    \small
+    \icon{envelope}
+    \href{mailto:sam297@cam.ac.uk}{\underline{sam297@cam.ac.uk}} $\;$
+    \icon{linkedin}
+    \href{https://www.linkedin.com/in/pouya-moeini-472b29177/}{\underline{pouya-moeini}} $\;$
+    \icon{link}
+    \href{https://pouyamoeini.github.io/}{\underline{pouyamoeini.github.io}}
+\end{center}
+
+\vspace{-0.85cm}
+
+% -------------------- EDUCATION --------------------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+
+    \education
+        {PhD in Engineering (Information Engineering)}
+        {Oct 2023 -- Present}
+        {University of Cambridge, UK | Probabilistic Systems, Information, and Inference Group (PSI$^2$)}
+        {}
+        {\textbf{Supervisor}: Prof Albert Guillén i Fàbregas\\
+         \textbf{Adviser}: Prof Ramji Venkataramanan}
+
+    \vspace{2pt}
+
+    \education
+        {BSc in Computer Engineering and Mathematics}
+        {Sep 2018 -- Jun 2023}
+        {Sharif University of Technology, Iran}
+        {}
+        {\textbf{Thesis}: \emph{Information-Theoretic Bounds for Online Learning and Sequential Prediction}\\
+         \textbf{Supervisor}: Prof Mahdieh Soleymani Baghshah}
+
+  \resumeSubHeadingListEnd
+
+% -------------------- RESEARCH PROFILE --------------------
+\section{\textbf{Research Profile}}
+
+\resumeSubHeadingListStart
+  \cvpara{Research interests}{Information-theoretic and probabilistic foundations of statistical inference, learning and coding, with an emphasis on fundamental limits: what is achievable and what is provably impossible.}
+  \cvpara{PhD research}{I study the mathematical foundations of Shannon theory, focusing on decision rules that do not know the true distribution (mismatched and universal decoders). Viewing decoding as multiple hypothesis testing, and using high-dimensional probability and combinatorics, \emph{I characterise what such rules can and cannot achieve.} Outcomes include a proof that the expurgated exponent is not universally achievable, answering a 1981 question of Csiszár and Körner {\color{sectioncol}[J1]}.}
+\resumeSubHeadingListEnd
+
+\vspace{-17pt}
+
+% -------------------- PUBLICATIONS --------------------
+\section{\textbf{Publications}}
+
+\begin{publist}
+
+  \pubgroup{Journal papers}
+
+  \pub{J1}{The Expurgated Error Exponent is Not Universally Achievable}
+      {\textbf{A. Moeini}, M. Dalai, and A. Guillén i Fàbregas}
+      {\textit{IEEE Transactions on Information Theory}, 2026}
+      {\ieeelink{https://ieeexplore.ieee.org/document/11814240}}
+
+  \pubgroup{Conference papers}
+
+  \pub{C4}{Random Gilbert--Varshamov Codes for Joint Source--Channel Coding}
+      {\textbf{A. Moeini} and A. Guillén i Fàbregas}
+      {\textit{IEEE International Symposium on Information Theory (ISIT)}, 2026}
+      {\ieeelink{https://ieeexplore.ieee.org/document/11653877}}
+
+  \pub{C3}{Two-Class Joint Source--Channel Coding: Expurgated Exponents with i.i.d.\ Distributions}
+      {\textbf{A. Moeini} and A. Guillén i Fàbregas}
+      {\textit{International Zurich Seminar on Information and Communication (IZS)}, 2026}
+      {\doilink{10.3929/ethz-c-000796722}}
+
+  \pub{C2}{Dual-Domain Exponent of Maximum Mutual Information Decoding}
+      {\textbf{A. Moeini} and A. Guillén i Fàbregas}
+      {\textit{IEEE Information Theory Workshop (ITW)}, 2025}
+      {\ieeelink{https://ieeexplore.ieee.org/document/11240350}}
+
+  \pub{C1}{Class-Based Expurgation Attains Csiszár's Expurgated Source--Channel Exponent}
+      {\textbf{A. Moeini} and A. Guillén i Fàbregas}
+      {\textit{IEEE Information Theory Workshop (ITW)}, 2025}
+      {\ieeelink{https://ieeexplore.ieee.org/document/11240453}}
+
+  \pubgroup{Under review}
+
+  \pub{S3}{Universal Decoding for Unequal Error Protection}
+      {\textbf{A. Moeini} and A. Guillén i Fàbregas}
+      {submitted to \textit{IEEE Information Theory Workshop (ITW)}, 2027}
+      {\arxivlink{https://arxiv.org/abs/2610.15423}}
+
+  \pub{S2}{An Upper Bound to the Undetected Error Exponent with Erasure Decoding at Positive Rates}
+      {\textbf{A. Moeini}, M. Dalai, and A. Guillén i Fàbregas}
+      {submitted to \textit{IEEE Information Theory Workshop (ITW)}, 2027}
+      {\arxivlink{https://arxiv.org/abs/2610.15420}}
+
+  \pub{S1}{A Counterexample to the Universal Achievability of the Expurgated Error Exponent}
+      {\textbf{A. Moeini}, M. Dalai, and A. Guillén i Fàbregas}
+      {submitted to \textit{IEEE Information Theory Workshop (ITW)}, 2027}
+      {}
+
+\end{publist}
+
+\vspace{-4pt}
+
+% -------------------- HONOURS AND AWARDS --------------------
+\section{\textbf{Honours and Awards}}
+
+\HonorListStart
+    \resumeHonors{2023}{\small Cambridge International Full Scholarship}{}{Cambridge, UK}
+    \resumeHonors{2022}{\small Summer Research Fellowship}{Aalto University}{Espoo, Finland}
+    \resumeHonors{2018}{Gold Medal}{\small International Olympiad on Astronomy and Astrophysics}{Beijing, China}
+    \resumeHonors{2017}{Gold Medal}{\small National Olympiad on Astronomy and Astrophysics}{Iran}
+\HonorListEnd
+
+\vspace{-2pt}
+
+% -------------------- ACADEMIC VISITS --------------------
+\section{\textbf{Academic Visits}}
+
+\resumeSubHeadingListStart
+  \visit{National University of Singapore}{Singapore}{Oct 2025}
+        {Institute of Data Science -- School of Computing, hosted by Prof Jonathan Scarlett}
+  \visit{University of Brescia}{Brescia, Italy}{Sep 2025, Sep 2026}
+        {Department of Information Engineering, hosted by Prof Marco Dalai}
+  \visit{Universitat Politècnica de Catalunya (UPC)}{Barcelona, Spain}{Oct 2026}
+        {Department of Signal Theory and Communications}
+\resumeSubHeadingListEnd
+
+% ==================== PAGE 2 ====================
+\newpage
+
+% -------------------- TALKS --------------------
+\section{\textbf{Talks and Presentations}}
+
+\resumeSubHeadingListStart
+  \cvpara{Conference talks}{IEEE ITW 2025 (two talks); IZS 2026; IEEE ISIT 2026.}
+  \cvpara{Seminar talks}{University of Brescia, Department of Information Engineering (2025, 2026).}
+  \cvpara{Posters}{IZS 2026; London Symposium on Information Theory (LSIT) 2025; Cambridge Information Theory Colloquium 2026.}
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+% -------------------- TEACHING --------------------
+\section{\textbf{Teaching Experience}}
+
+\resumeSubHeadingListStart
+  \role{\textbf{Supervisor} \footnotesize{\icon{university} University of Cambridge}}{Oct 2024 -- Present}
+  \begin{tightbullets}
+    \item Information Theory and Coding (3F7, 3rd year), Michaelmas 2024--26
+    \item Data Transmission (3F4, 3rd year), Lent 2025, 2026
+    \item Mathematical Methods (2P7, 2nd year), 2026--27
+    \item Mathematics (1P4, 1st year), Easter 2026, Michaelmas 2026
+  \end{tightbullets}
+  \vspace{4pt}
+
+  \role{\textbf{Teaching Assistant} \footnotesize{\icon{university} Sharif University of Technology}}{2020 -- 2023}
+  {\footnotesize Theoretical Machine Learning (graduate), Statistical Machine Learning (graduate), Information Theory and Coding (graduate), Mathematical Statistics, Regression Analysis, Artificial Intelligence, Linear Algebra, Data Structures and Algorithms.\par}
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+% -------------------- WORK EXPERIENCE --------------------
+\section{\textbf{Work Experience}}
+
+\resumeSubHeadingListStart
+  \role{\textbf{Research Fellow} $|$ \emph{Probabilistic Machine Learning Group, Aalto University}}{Jul 2022 -- Oct 2022}
+  {\footnotesize Supervised by Prof Samuel Kaski.\par}
+  \begin{tightbullets}
+    \item Worked on making Approximate Bayesian Computation (ABC) robust to outliers and to uninformative or misspecified summary statistics, using a gradient-free method that weights the statistics by minimising the maximum mean discrepancy (MMD), a kernel two-sample test statistic.
+    \item Designed a sampler that keeps the robustness of MMD while using only a small budget of MMD evaluations.
+  \end{tightbullets}
+  \vspace{4pt}
+
+  \role{\textbf{Data Scientist Intern} $|$ \emph{Comma AI-Med}}{Mar 2023 -- Jun 2023}
+  \begin{tightbullets}
+    \item Designed, implemented and trained a generative adversarial network (GAN) in PyTorch that synthesises realistic tumours in mammography images.
+    \item Used the synthetic images to augment scarce labelled data for training tumour-detection models.
+  \end{tightbullets}
+  \vspace{4pt}
+
+  \role{\textbf{Data Engineer Intern} $|$ \emph{Institute for Research in Fundamental Sciences (IPM)}}{Jun 2020 -- Sep 2020}
+  \begin{tightbullets}
+    \item Built a weather-station data pipeline and a cloud-cover prediction model for the Iranian National Observatory.
+  \end{tightbullets}
+\resumeSubHeadingListEnd
+
+\vspace{-8pt}
+
+% -------------------- SERVICE --------------------
+\section{\textbf{Service and Memberships}}
+
+\resumeSubHeadingListStart
+  \cvpara{Reviewer}{\textit{IEEE Transactions on Information Theory}; IEEE International Symposium on Information Theory (ISIT); International Zurich Seminar on Information and Communication (IZS).}
+  \cvpara{Member}{IEEE Information Theory Society; Cambridge Philosophical Society; The Archimedeans.}
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+% -------------------- SELECTED COURSES --------------------
+\section{\textbf{Selected Courses}}
+
+\resumeSubHeadingListStart
+  \cvpara{University of Cambridge}{Computational statistics and machine learning, Advanced information theory and coding.}
+  \cvpara{Sharif University of Technology}{Information-theoretic methods in high-dimensional statistics, Machine learning theory, Information theory and coding, High-dimensional probability, Bayesian methods in statistics, Graphical models.}
+  \cvpara{University of Cambridge (audited)}{Probabilistic combinatorics, Entropy methods in combinatorics.}
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+% -------------------- SKILLS --------------------
+\section{\textbf{Skills}}
+
+\resumeSubHeadingListStart
+  \cvpara{Programming}{Python, C++, SQL, Julia, R, Java}
+  \cvpara{Scientific computing and ML}{PyTorch, NumPy, pandas, SciPy, scikit-learn}
+  \cvpara{Tools}{Git, Linux, LaTeX}
+\resumeSubHeadingListEnd
+
+\vspace{-10pt}
+
+% -------------------- REFERENCES --------------------
+\section{\textbf{References}}
+
+\hspace{0.15in}%
+\referee{Prof Albert Guillén i Fàbregas}{University of Cambridge}{albert.guillen@eng.cam.ac.uk}\hfill
+\referee{Prof Marco Dalai}{University of Brescia}{marco.dalai@unibs.it}\hfill
+\referee{Prof Jossy Sayir}{University of Cambridge}{js851@cam.ac.uk}
+
+\end{document}
