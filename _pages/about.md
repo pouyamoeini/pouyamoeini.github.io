@@ -36,7 +36,13 @@ I am part of the <a href="https://psi2.eng.cam.ac.uk/" target="_blank">Probabili
 Before Cambridge, I studied Computer Engineering and Mathematics at <a href='https://en.sharif.ir/'>Sharif University of Technology</a>.
 <br>
 <br>
-My research is in information theory and probability, with interests extending to statistical inference and learning theory. I am drawn to questions about fundamental limits and to the tools used to establish them, such as large deviations, combinatorics, and graph theory. In my PhD, I study two such limits, capacity and the reliability function, in universal and mismatched settings. Before my PhD, I worked on information-theoretic bounds for online learning and on robust approximate Bayesian computation under model misspecification.
+My research lies in information theory and probability, with interests extending to statistical inference and learning theory. I am particularly drawn to fundamental limits and to the tools used to establish them, including large deviations, combinatorics and graph theory.
+<br>
+<br>
+In my PhD, I study two such limits, the <strong>mismatch capacity</strong> and the <strong>reliability function</strong>, for decoders that do not know the true channel, as in mismatched and universal decoding.
+<br>
+<br>
+Before my PhD, I worked on information-theoretic bounds for online learning and on robust approximate Bayesian computation under model misspecification.
 <br>
 <br>
 My CV is available <a href="https://pouyamoeini.github.io/assets/pdf/my_cv.pdf">here</a> (last updated December 2026).
