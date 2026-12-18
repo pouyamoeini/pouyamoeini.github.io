@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Visited Dr. Jonathan Scarlett at the National University of Singapore, Singapore.
+Visited Prof. Jonathan Scarlett at the National University of Singapore, Singapore.
