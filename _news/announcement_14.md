@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper accepted to the International Zurich Seminar on Information and Communication (IZS 2026): [Two-Class Joint Source-Channel Coding: Expurgated Exponents with i.i.d. Distributions](https://arxiv.org/abs/2601.14985).
+Paper accepted to the International Zurich Seminar on Information and Communication (IZS 2026): [Two-Class Joint Source-Channel Coding: Expurgated Exponents with i.i.d. Distributions](https://doi.org/10.3929/ethz-c-000796722).
