@@ -195,6 +195,22 @@ ul.task-list input[type="checkbox"] {
 
 // Profile
 
+.research-statement {
+  display: flow-root;
+  padding: 0.75rem 1rem;
+  background-color: color-mix(in srgb, var(--global-theme-color) 4%, var(--global-bg-color));
+  border-left: 3px solid color-mix(in srgb, var(--global-theme-color) 66%, var(--global-bg-color));
+  border-radius: 0 4px 4px 0;
+
+  html[data-theme="dark"] & {
+    background-color: color-mix(in srgb, var(--global-theme-color) 7%, var(--global-bg-color));
+  }
+
+  @media (max-width: 767px) {
+    padding: 0.65rem 0.8rem;
+  }
+}
+
 .profile {
   width: 100%;
 
