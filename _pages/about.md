@@ -33,7 +33,7 @@ latest_posts:
 I am a final-year PhD student in the Department of Engineering at the University of Cambridge and a member of <a href='https://www.trinhall.cam.ac.uk/'>Trinity Hall</a>, supervised by <a href='https://guillen-it.github.io'>Prof. Albert Guillén i Fàbregas</a>.
 I am part of the <a href="https://psi2.eng.cam.ac.uk/" target="_blank">Probabilistic Systems, Information, and Inference</a> (PSI<sup>2</sup>) Group in the Division of <a href="https://divf.eng.cam.ac.uk/" target="_blank">Information Engineering</a>, and my PhD is generously supported by the Cambridge Trust.
 
-I use probability and information theory to determine the **fundamental limits** of statistical inference, learning and communication. I am particularly interested in how these limits change when the underlying model is **unknown or misspecified**.
+I use probability and information theory to study the **fundamental limits** of **statistical inference, learning and communication**. I am particularly interested in how these limits change when the underlying model is unknown or misspecified.
 {: .research-statement }
 
 In my PhD, I study [capacity](https://arxiv.org/abs/2612.27539) and the [reliability function](https://arxiv.org/abs/2603.01736) in mismatched and universal decoding, where the decoder may not know the actual channel.
