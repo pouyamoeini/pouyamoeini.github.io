@@ -198,12 +198,14 @@ ul.task-list input[type="checkbox"] {
 .research-statement {
   display: flow-root;
   padding: 0.75rem 1rem;
-  background-color: color-mix(in srgb, var(--global-theme-color) 4%, var(--global-bg-color));
-  border-left: 3px solid color-mix(in srgb, var(--global-theme-color) 66%, var(--global-bg-color));
+  background-color: rgba($purple-color, 0.04);
+  background-clip: padding-box;
+  border-left: 3px solid rgba($purple-color, 0.66);
   border-radius: 0 4px 4px 0;
 
   html[data-theme="dark"] & {
-    background-color: color-mix(in srgb, var(--global-theme-color) 7%, var(--global-bg-color));
+    background-color: rgba($cyan-color, 0.07);
+    border-left-color: rgba($cyan-color, 0.66);
   }
 
   @media (max-width: 767px) {
