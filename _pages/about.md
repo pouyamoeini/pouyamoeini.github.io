@@ -30,7 +30,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD student in the Department of Engineering at the University of Cambridge and a member of <a href='https://www.trinhall.cam.ac.uk/'>Trinity Hall</a>, supervised by <a href='https://guillen-it.github.io'>Prof. Albert Guillén i Fàbregas</a>.
+I am a final-year PhD student in the Department of Engineering at the University of Cambridge and a member of <a href='https://www.trinhall.cam.ac.uk/'>Trinity Hall</a>, supervised by <a href='https://guillen-it.github.io'>Prof. Albert Guillén i Fàbregas</a>.
 I am part of the <a href="https://psi2.eng.cam.ac.uk/" target="_blank">Probabilistic Systems, Information, and Inference</a> (PSI<sup>2</sup>) Group in the Division of <a href="https://divf.eng.cam.ac.uk/" target="_blank">Information Engineering</a>, and my PhD is generously supported by the Cambridge Trust.
 
 I use probability and information theory to determine the fundamental limits of statistical inference, learning and communication. I am particularly interested in how these limits change when the underlying model is unknown or misspecified.
