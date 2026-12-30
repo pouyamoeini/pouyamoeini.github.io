@@ -203,6 +203,10 @@ ul.task-list input[type="checkbox"] {
   border-left: 3px solid rgba($purple-color, 0.66);
   border-radius: 0 4px 4px 0;
 
+  .research-method {
+    color: var(--global-theme-color);
+  }
+
   html[data-theme="dark"] & {
     background-color: rgba($cyan-color, 0.07);
     border-left-color: rgba($cyan-color, 0.66);
